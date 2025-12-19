@@ -19,7 +19,9 @@ DEFAULT_SECTIONS: list[str] = [
     "drug_interactions",
     "adverse_reactions",
     "dosage_and_administration",
+    # Some labels use "pregnancy"; OTC labels often use "pregnancy_or_breast_feeding".
     "pregnancy",
+    "pregnancy_or_breast_feeding",
     "use_in_specific_populations",
 ]
 
